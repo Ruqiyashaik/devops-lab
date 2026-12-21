@@ -1,0 +1,6 @@
+.terraform/
+devopslab2/
+*.tfvars
+*.log
+*.tfstate
+*.tfstate.*
